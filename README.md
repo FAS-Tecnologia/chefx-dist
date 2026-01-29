@@ -1,2 +1,2 @@
 # chefx-dist
-Distribuições da aplicação ChefX
+Será disponibilizado instalador e atualizações da aplicação ChefX
